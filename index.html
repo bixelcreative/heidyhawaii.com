@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heidy Vicente · Hotel Sales &amp; Marketing, Honolulu</title>
+<meta name="description" content="Heidy Vicente is a hotel sales and marketing leader in Honolulu. Contact: hello@heidyhawaii.com">
+<link rel="canonical" href="https://heidyhawaii.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://heidyhawaii.com/">
+<meta property="og:title" content="Heidy Vicente · Hotel Sales & Marketing, Honolulu">
+<meta property="og:description" content="Hotel sales and marketing leader in Honolulu.">
+<meta property="og:image" content="https://heidyhawaii.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF9F6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /*
+    Proportions are built on φ (1.618) and Fibonacci steps.
+    Spacing: 8 · 13 · 21 · 34 · 55 · 89
+    Type:    13 · 21 · 34 · 55
+    Columns: photo 1.618fr : text 1fr, inside a 987px frame (Fibonacci).
+  */
+  :root {
+    --paper: #FBF9F6;
+    --ink: #1E1D1B;
+    --muted: #6B6761;
+    --rule: #E4DFD8;
+    --sea: #0F4C5C;
+    --serif: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+    --sans: "Inter", -apple-system, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .frame {
+    max-width: 987px;
+    margin: 0 auto;
+    padding: 34px 21px 55px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Wordmark (placeholder logo) */
+  .mark {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    color: var(--ink);
+    text-decoration: none;
+    line-height: 1;
+  }
+  .mark .h {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 21px;
+    letter-spacing: 0.2px;
+  }
+  .mark .rule {
+    width: 13px;
+    height: 1px;
+    background: currentColor;
+    align-self: center;
+    opacity: 0.55;
+  }
+  .mark .place {
+    font-family: var(--sans);
+    font-size: 8px;
+    font-weight: 500;
+    letter-spacing: 2.6px;
+    text-transform: uppercase;
+  }
+
+  main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 34px;
+    margin-top: 34px;
+    align-content: start;
+  }
+  .photo {
+    margin: 0;
+    aspect-ratio: 1067 / 1520; /* the photo's own shape, uncropped */
+    overflow: hidden;
+    background: #EFEBE5;
+  }
+  .photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .eyebrow {
+    margin: 0 0 13px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  h1 {
+    margin: 0 0 21px;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 44px;
+    line-height: 1;
+    letter-spacing: -0.5px;
+  }
+  .bio {
+    margin: 0 0 34px;
+    font-family: var(--serif);
+    font-size: 21px;
+    line-height: 1.38;
+    max-width: 34em;
+  }
+  .links {
+    list-style: none;
+    margin: 0;
+    padding: 21px 0 0;
+    border-top: 1px solid var(--rule);
+    display: grid;
+    gap: 8px;
+  }
+  .links a {
+    color: var(--sea);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+  }
+  .links a:hover, .links a:focus-visible { border-bottom-color: currentColor; }
+  .links span {
+    display: inline-block;
+    width: 72px;
+    font-size: 11px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  footer {
+    margin-top: 55px;
+    font-size: 11px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  @media (min-width: 760px) {
+    .frame { padding: 55px 34px 55px; }
+    main {
+      grid-template-columns: 1.618fr 1fr;
+      gap: 55px;
+      margin-top: 55px;
+      align-items: end;
+      align-content: center;
+    }
+    h1 { font-size: 55px; }
+    .text { padding-bottom: 8px; }
+  }
+</style>
+</head>
+<body>
+  <div class="frame">
+    <header>
+      <a class="mark" href="/" aria-label="Heidy Hawaii, home">
+        <span class="h">Heidy</span><span class="rule" aria-hidden="true"></span><span class="place">Hawaii</span>
+      </a>
+    </header>
+
+    <main>
+      <figure class="photo">
+        <img src="heidy-vicente.jpg" width="1067" height="1520" alt="Heidy Vicente in a courtyard, in front of a teal tiled arch">
+      </figure>
+
+      <div class="text">
+        <p class="eyebrow">Hotel Sales &amp; Marketing · Honolulu</p>
+        <h1>Heidy Vicente</h1>
+        <p class="bio">A hotel sales and marketing leader with more than a decade in Waikīkī hospitality. Heidy opened the first AC Hotel in Honolulu, led a Waikīkī hotel's move into Tapestry Collection by Hilton, and was named one of the Top 50 Women Leaders of Hawaii in 2024.</p>
+        <ul class="links">
+          <li><span>Email</span><a href="mailto:hello@heidyhawaii.com">hello@heidyhawaii.com</a></li>
+          <!-- LinkedIn row goes here once we have her profile URL:
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/PROFILE/" target="_blank" rel="noopener">View profile</a></li> -->
+        </ul>
+      </div>
+    </main>
+
+    <footer>Honolulu, Hawaiʻi</footer>
+  </div>
+</body>
+</html>
